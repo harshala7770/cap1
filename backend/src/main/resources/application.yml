@@ -1,0 +1,72 @@
+spring:
+  application:
+    name: clinical-qa-backend
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/clinical_qa?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+    username: ${DB_USERNAME:root}
+    password: ${DB_PASSWORD:}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    hikari:
+      maximum-pool-size: 10
+      minimum-idle: 2
+      connection-timeout: 30000
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+        format_sql: true
+
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+    baseline-on-migrate: true
+
+  servlet:
+    multipart:
+      enabled: true
+      max-file-size: 50MB
+      max-request-size: 50MB
+
+server:
+  port: 8080
+  error:
+    include-message: never
+    include-stacktrace: never
+
+springdoc:
+  api-docs:
+    path: /api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+    operationsSorter: method
+
+logging:
+  level:
+    com.clinicqa: DEBUG
+    org.springframework: WARN
+  pattern:
+    console: "%d{HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
+
+app:
+  jwt:
+    secret: ClinicalQA2024SecureJWTSecretKeyForHMAC256Algorithm!
+    expiration-ms: 604800000  # 7 days
+  upload:
+    directory: ${UPLOAD_DIR:./uploads}
+    allowed-types: application/pdf,text/plain
+    max-size-mb: 50
+  ai:
+    enabled: ${AI_ENABLED:false}
+    api-key: ${GEMINI_API_KEY:}
+    model: gemini-1.5-flash
+    max-tokens: 4096
+    evidence-sufficiency-threshold: 0.3
+  cors:
+    allowed-origins: ${CORS_ORIGINS:http://localhost:5173,http://localhost:3000}
+  csv:
+    directory: ${CSV_DIRECTORY:./dataset/csv}

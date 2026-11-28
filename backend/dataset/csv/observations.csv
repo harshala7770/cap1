@@ -1,0 +1,91 @@
+DATE,PATIENT,ENCOUNTER,CODE,DESCRIPTION,VALUE,UNITS,TYPE
+2022-01-10,a1b2c3d4-0001-0001-0001-000000000001,enc-0001-01,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,7.2,%,numeric
+2022-01-10,a1b2c3d4-0001-0001-0001-000000000001,enc-0001-01,2093-3,Cholesterol [Mass/volume] in Serum or Plasma,195,mg/dL,numeric
+2022-01-10,a1b2c3d4-0001-0001-0001-000000000001,enc-0001-01,8480-6,Systolic Blood Pressure,142,mmHg,numeric
+2022-01-10,a1b2c3d4-0001-0001-0001-000000000001,enc-0001-01,8462-4,Diastolic Blood Pressure,88,mmHg,numeric
+2022-01-10,a1b2c3d4-0001-0001-0001-000000000001,enc-0001-01,2345-7,Glucose [Mass/volume] in Serum or Plasma,145,mg/dL,numeric
+2022-06-15,a1b2c3d4-0001-0001-0001-000000000001,enc-0001-02,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,7.8,%,numeric
+2022-06-15,a1b2c3d4-0001-0001-0001-000000000001,enc-0001-02,8480-6,Systolic Blood Pressure,148,mmHg,numeric
+2022-06-15,a1b2c3d4-0001-0001-0001-000000000001,enc-0001-02,8462-4,Diastolic Blood Pressure,92,mmHg,numeric
+2022-06-15,a1b2c3d4-0001-0001-0001-000000000001,enc-0001-02,2345-7,Glucose [Mass/volume] in Serum or Plasma,168,mg/dL,numeric
+2023-02-20,a1b2c3d4-0001-0001-0001-000000000001,enc-0001-03,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,8.1,%,numeric
+2023-02-20,a1b2c3d4-0001-0001-0001-000000000001,enc-0001-03,8480-6,Systolic Blood Pressure,155,mmHg,numeric
+2023-02-20,a1b2c3d4-0001-0001-0001-000000000001,enc-0001-03,8462-4,Diastolic Blood Pressure,96,mmHg,numeric
+2023-09-05,a1b2c3d4-0001-0001-0001-000000000001,enc-0001-04,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,7.5,%,numeric
+2023-09-05,a1b2c3d4-0001-0001-0001-000000000001,enc-0001-04,8480-6,Systolic Blood Pressure,138,mmHg,numeric
+2023-09-05,a1b2c3d4-0001-0001-0001-000000000001,enc-0001-04,8462-4,Diastolic Blood Pressure,85,mmHg,numeric
+2023-09-05,a1b2c3d4-0001-0001-0001-000000000001,enc-0001-04,2093-3,Cholesterol [Mass/volume] in Serum or Plasma,182,mg/dL,numeric
+2024-03-12,a1b2c3d4-0001-0001-0001-000000000001,enc-0001-05,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,7.0,%,numeric
+2024-03-12,a1b2c3d4-0001-0001-0001-000000000001,enc-0001-05,8480-6,Systolic Blood Pressure,135,mmHg,numeric
+2024-03-12,a1b2c3d4-0001-0001-0001-000000000001,enc-0001-05,8462-4,Diastolic Blood Pressure,82,mmHg,numeric
+2024-03-12,a1b2c3d4-0001-0001-0001-000000000001,enc-0001-05,2345-7,Glucose [Mass/volume] in Serum or Plasma,128,mg/dL,numeric
+2021-05-08,a1b2c3d4-0002-0002-0002-000000000002,enc-0002-01,59408-5,Oxygen saturation in Arterial blood by Pulse oximetry,97,%,numeric
+2021-05-08,a1b2c3d4-0002-0002-0002-000000000002,enc-0002-01,8480-6,Systolic Blood Pressure,118,mmHg,numeric
+2021-05-08,a1b2c3d4-0002-0002-0002-000000000002,enc-0002-01,8462-4,Diastolic Blood Pressure,76,mmHg,numeric
+2022-11-14,a1b2c3d4-0002-0002-0002-000000000002,enc-0002-02,59408-5,Oxygen saturation in Arterial blood by Pulse oximetry,94,%,numeric
+2022-11-14,a1b2c3d4-0002-0002-0002-000000000002,enc-0002-02,8480-6,Systolic Blood Pressure,122,mmHg,numeric
+2022-11-14,a1b2c3d4-0002-0002-0002-000000000002,enc-0002-02,8462-4,Diastolic Blood Pressure,78,mmHg,numeric
+2023-07-20,a1b2c3d4-0002-0002-0002-000000000002,enc-0002-03,59408-5,Oxygen saturation in Arterial blood by Pulse oximetry,96,%,numeric
+2023-07-20,a1b2c3d4-0002-0002-0002-000000000002,enc-0002-03,8480-6,Systolic Blood Pressure,120,mmHg,numeric
+2020-03-05,a1b2c3d4-0003-0003-0003-000000000003,enc-0003-01,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,9.2,%,numeric
+2020-03-05,a1b2c3d4-0003-0003-0003-000000000003,enc-0003-01,2093-3,Cholesterol [Mass/volume] in Serum or Plasma,248,mg/dL,numeric
+2020-03-05,a1b2c3d4-0003-0003-0003-000000000003,enc-0003-01,8480-6,Systolic Blood Pressure,168,mmHg,numeric
+2020-03-05,a1b2c3d4-0003-0003-0003-000000000003,enc-0003-01,8462-4,Diastolic Blood Pressure,102,mmHg,numeric
+2020-03-05,a1b2c3d4-0003-0003-0003-000000000003,enc-0003-01,10839-9,Troponin T.cardiac [Mass/volume] in Serum or Plasma,2.4,ng/mL,numeric
+2021-01-18,a1b2c3d4-0003-0003-0003-000000000003,enc-0003-02,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,8.5,%,numeric
+2021-01-18,a1b2c3d4-0003-0003-0003-000000000003,enc-0003-02,2093-3,Cholesterol [Mass/volume] in Serum or Plasma,220,mg/dL,numeric
+2021-01-18,a1b2c3d4-0003-0003-0003-000000000003,enc-0003-02,8480-6,Systolic Blood Pressure,152,mmHg,numeric
+2022-08-30,a1b2c3d4-0003-0003-0003-000000000003,enc-0003-03,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,7.8,%,numeric
+2022-08-30,a1b2c3d4-0003-0003-0003-000000000003,enc-0003-03,2093-3,Cholesterol [Mass/volume] in Serum or Plasma,195,mg/dL,numeric
+2022-08-30,a1b2c3d4-0003-0003-0003-000000000003,enc-0003-03,8480-6,Systolic Blood Pressure,145,mmHg,numeric
+2023-11-15,a1b2c3d4-0003-0003-0003-000000000003,enc-0003-04,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,7.2,%,numeric
+2023-11-15,a1b2c3d4-0003-0003-0003-000000000003,enc-0003-04,8480-6,Systolic Blood Pressure,138,mmHg,numeric
+2023-11-15,a1b2c3d4-0003-0003-0003-000000000003,enc-0003-04,2093-3,Cholesterol [Mass/volume] in Serum or Plasma,178,mg/dL,numeric
+2023-02-14,a1b2c3d4-0004-0004-0004-000000000004,enc-0004-01,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,6.1,%,numeric
+2023-02-14,a1b2c3d4-0004-0004-0004-000000000004,enc-0004-01,8480-6,Systolic Blood Pressure,112,mmHg,numeric
+2023-02-14,a1b2c3d4-0004-0004-0004-000000000004,enc-0004-01,2345-7,Glucose [Mass/volume] in Serum or Plasma,105,mg/dL,numeric
+2024-01-08,a1b2c3d4-0004-0004-0004-000000000004,enc-0004-02,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,6.8,%,numeric
+2024-01-08,a1b2c3d4-0004-0004-0004-000000000004,enc-0004-02,8480-6,Systolic Blood Pressure,118,mmHg,numeric
+2024-01-08,a1b2c3d4-0004-0004-0004-000000000004,enc-0004-02,2345-7,Glucose [Mass/volume] in Serum or Plasma,132,mg/dL,numeric
+2021-09-22,a1b2c3d4-0005-0005-0005-000000000005,enc-0005-01,8480-6,Systolic Blood Pressure,145,mmHg,numeric
+2021-09-22,a1b2c3d4-0005-0005-0005-000000000005,enc-0005-01,8462-4,Diastolic Blood Pressure,90,mmHg,numeric
+2022-04-17,a1b2c3d4-0005-0005-0005-000000000005,enc-0005-02,8480-6,Systolic Blood Pressure,152,mmHg,numeric
+2022-04-17,a1b2c3d4-0005-0005-0005-000000000005,enc-0005-02,8462-4,Diastolic Blood Pressure,94,mmHg,numeric
+2023-10-03,a1b2c3d4-0005-0005-0005-000000000005,enc-0005-03,8480-6,Systolic Blood Pressure,138,mmHg,numeric
+2023-10-03,a1b2c3d4-0005-0005-0005-000000000005,enc-0005-03,8462-4,Diastolic Blood Pressure,86,mmHg,numeric
+2022-07-11,a1b2c3d4-0006-0006-0006-000000000006,enc-0006-01,59408-5,Oxygen saturation in Arterial blood by Pulse oximetry,98,%,numeric
+2022-07-11,a1b2c3d4-0006-0006-0006-000000000006,enc-0006-01,8480-6,Systolic Blood Pressure,116,mmHg,numeric
+2023-12-05,a1b2c3d4-0006-0006-0006-000000000006,enc-0006-02,59408-5,Oxygen saturation in Arterial blood by Pulse oximetry,93,%,numeric
+2023-12-05,a1b2c3d4-0006-0006-0006-000000000006,enc-0006-02,8480-6,Systolic Blood Pressure,120,mmHg,numeric
+2019-05-20,a1b2c3d4-0007-0007-0007-000000000007,enc-0007-01,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,10.1,%,numeric
+2019-05-20,a1b2c3d4-0007-0007-0007-000000000007,enc-0007-01,2093-3,Cholesterol [Mass/volume] in Serum or Plasma,268,mg/dL,numeric
+2019-05-20,a1b2c3d4-0007-0007-0007-000000000007,enc-0007-01,8480-6,Systolic Blood Pressure,178,mmHg,numeric
+2019-05-20,a1b2c3d4-0007-0007-0007-000000000007,enc-0007-01,8462-4,Diastolic Blood Pressure,108,mmHg,numeric
+2020-11-08,a1b2c3d4-0007-0007-0007-000000000007,enc-0007-02,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,9.4,%,numeric
+2020-11-08,a1b2c3d4-0007-0007-0007-000000000007,enc-0007-02,2093-3,Cholesterol [Mass/volume] in Serum or Plasma,235,mg/dL,numeric
+2020-11-08,a1b2c3d4-0007-0007-0007-000000000007,enc-0007-02,8480-6,Systolic Blood Pressure,162,mmHg,numeric
+2021-07-25,a1b2c3d4-0007-0007-0007-000000000007,enc-0007-03,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,8.8,%,numeric
+2021-07-25,a1b2c3d4-0007-0007-0007-000000000007,enc-0007-03,8480-6,Systolic Blood Pressure,155,mmHg,numeric
+2022-09-14,a1b2c3d4-0007-0007-0007-000000000007,enc-0007-04,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,8.2,%,numeric
+2022-09-14,a1b2c3d4-0007-0007-0007-000000000007,enc-0007-04,8480-6,Systolic Blood Pressure,148,mmHg,numeric
+2023-04-28,a1b2c3d4-0007-0007-0007-000000000007,enc-0007-05,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,7.6,%,numeric
+2023-04-28,a1b2c3d4-0007-0007-0007-000000000007,enc-0007-05,8480-6,Systolic Blood Pressure,140,mmHg,numeric
+2023-04-28,a1b2c3d4-0007-0007-0007-000000000007,enc-0007-05,2093-3,Cholesterol [Mass/volume] in Serum or Plasma,198,mg/dL,numeric
+2023-06-19,a1b2c3d4-0008-0008-0008-000000000008,enc-0008-01,8480-6,Systolic Blood Pressure,110,mmHg,numeric
+2023-06-19,a1b2c3d4-0008-0008-0008-000000000008,enc-0008-01,8462-4,Diastolic Blood Pressure,70,mmHg,numeric
+2023-06-19,a1b2c3d4-0008-0008-0008-000000000008,enc-0008-01,2093-3,Cholesterol [Mass/volume] in Serum or Plasma,168,mg/dL,numeric
+2020-08-14,a1b2c3d4-0009-0009-0009-000000000009,enc-0009-01,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,6.8,%,numeric
+2020-08-14,a1b2c3d4-0009-0009-0009-000000000009,enc-0009-01,8480-6,Systolic Blood Pressure,128,mmHg,numeric
+2020-08-14,a1b2c3d4-0009-0009-0009-000000000009,enc-0009-01,2093-3,Cholesterol [Mass/volume] in Serum or Plasma,210,mg/dL,numeric
+2021-12-07,a1b2c3d4-0009-0009-0009-000000000009,enc-0009-02,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,7.4,%,numeric
+2021-12-07,a1b2c3d4-0009-0009-0009-000000000009,enc-0009-02,8480-6,Systolic Blood Pressure,132,mmHg,numeric
+2021-12-07,a1b2c3d4-0009-0009-0009-000000000009,enc-0009-02,2093-3,Cholesterol [Mass/volume] in Serum or Plasma,218,mg/dL,numeric
+2022-10-22,a1b2c3d4-0009-0009-0009-000000000009,enc-0009-03,4548-4,Hemoglobin A1c/Hemoglobin.total in Blood,7.1,%,numeric
+2022-10-22,a1b2c3d4-0009-0009-0009-000000000009,enc-0009-03,8480-6,Systolic Blood Pressure,126,mmHg,numeric
+2022-10-22,a1b2c3d4-0009-0009-0009-000000000009,enc-0009-03,2093-3,Cholesterol [Mass/volume] in Serum or Plasma,195,mg/dL,numeric
+2021-03-16,a1b2c3d4-0010-0010-0010-000000000010,enc-0010-01,8480-6,Systolic Blood Pressure,122,mmHg,numeric
+2021-03-16,a1b2c3d4-0010-0010-0010-000000000010,enc-0010-01,59408-5,Oxygen saturation in Arterial blood by Pulse oximetry,97,%,numeric
+2022-08-24,a1b2c3d4-0010-0010-0010-000000000010,enc-0010-02,59408-5,Oxygen saturation in Arterial blood by Pulse oximetry,94,%,numeric
+2022-08-24,a1b2c3d4-0010-0010-0010-000000000010,enc-0010-02,8480-6,Systolic Blood Pressure,126,mmHg,numeric
+2023-05-11,a1b2c3d4-0010-0010-0010-000000000010,enc-0010-03,59408-5,Oxygen saturation in Arterial blood by Pulse oximetry,96,%,numeric
+2023-05-11,a1b2c3d4-0010-0010-0010-000000000010,enc-0010-03,8480-6,Systolic Blood Pressure,124,mmHg,numeric
